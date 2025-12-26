@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=NumberCheck
+comment1.params=num
+comment1.target=void\ checkNumber(int)
+comment2.params=num\ flag
+comment2.target=void\ checkNumber(int,\ boolean)
+comment3.params=args
+comment3.target=void\ main(java.lang.String[])
+numComments=4
